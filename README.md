@@ -33,7 +33,7 @@ Step 5 matters twice: it proves every language really filled the matrix, and it 
 ## Quick start
 
 ```bash
-git clone <your-repo-url> MatrixBench
+https://github.com/Aditya-Anand-Yadav/MatrixBench.git
 cd MatrixBench
 pip install -r requirements.txt     # pandas, matplotlib, numpy
 
