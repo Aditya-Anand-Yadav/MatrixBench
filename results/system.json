@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-28 10:46",
+  "os": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "logical_cores": 1,
+  "ram_gb": 3.9,
+  "tools": {
+    "C": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "C++": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "Java": "openjdk version \"21.0.13.1\" 2026-11-17",
+    "Python": "Python 3.12.3",
+    "R": "Rscript (R) version 4.3.3 (2024-02-29)",
+    "MATLAB/Octave": "GNU Octave, version 8.4.0",
+    "JavaScript": "v22.23.5",
+    "NumPy": "2.5.4"
+  }
+}
